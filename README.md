@@ -1,4 +1,4 @@
-http://jfvse.me/todoApp/
+https://todo-app-ruddy-five-19.vercel.app/
 # Simple Todo List Web App
 
 A basic todo list application built with HTML, CSS, and JavaScript. No frameworks required.
