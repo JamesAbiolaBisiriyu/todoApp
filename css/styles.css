@@ -1,3 +1,4 @@
+/* Main body styling for centering and font */
 body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     background-color: #fafafa;
@@ -10,6 +11,7 @@ body {
     color: #333;
 }
 
+/* Container for the todo app */
 .container {
     background: white;
     padding: 40px;
@@ -18,6 +20,7 @@ body {
     box-sizing: border-box;
 }
 
+/* Title styling */
 h1 {
     text-align: center;
     font-size: 2rem;
@@ -26,11 +29,13 @@ h1 {
     color: #111;
 }
 
+/* Theme toggle section */
 #theme-toggle {
     text-align: center;
     margin-bottom: 20px;
 }
 
+/* Dark mode button styling */
 #dark-mode-btn {
     background: none;
     border: 1px solid #e0e0e0;
@@ -45,6 +50,7 @@ h1 {
     background-color: #f0f0f0;
 }
 
+/* Dark mode button in dark mode */
 body.dark-mode #dark-mode-btn {
     background-color: #333;
     color: #fff;
@@ -55,12 +61,14 @@ body.dark-mode #dark-mode-btn:hover {
     background-color: #555;
 }
 
+/* Todo form styling */
 #todo-form {
     display: flex;
     margin-bottom: 30px;
     gap: 10px;
 }
 
+/* Todo input styling */
 #todo-input {
     flex: 1;
     padding: 12px 16px;
@@ -75,6 +83,7 @@ body.dark-mode #dark-mode-btn:hover {
     border-color: #007bff;
 }
 
+/* Submit button styling */
 button[type="submit"] {
     padding: 12px 20px;
     border: none;
@@ -90,6 +99,7 @@ button[type="submit"]:hover {
     background-color: #0056b3;
 }
 
+/* Filters section */
 #filters {
     display: flex;
     justify-content: center;
@@ -97,6 +107,7 @@ button[type="submit"]:hover {
     margin-bottom: 20px;
 }
 
+/* Filter button styling */
 .filter-btn {
     padding: 8px 16px;
     border: 1px solid #e0e0e0;
@@ -118,12 +129,14 @@ button[type="submit"]:hover {
     background-color: #f0f0f0;
 }
 
+/* List styling */
 ul {
     list-style: none;
     padding: 0;
     margin: 0;
 }
 
+/* List item styling */
 li {
     display: flex;
     justify-content: space-between;
@@ -160,6 +173,7 @@ li.completed .task-text {
     transition: opacity 0.2s;
 }
 
+/* Complete and delete buttons */
 .complete-btn, .delete-btn {
     background: none;
     border: none;
@@ -182,6 +196,7 @@ li.completed .task-text {
     color: #dc3545;
 }
 
+/* Clear completed button */
 #clear-completed {
     display: block;
     margin: 20px auto 0;

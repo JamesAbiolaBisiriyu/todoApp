@@ -1,28 +1,37 @@
+<!-- Main HTML structure for the Todo List app -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Simple Todo List</title>
+    <!-- Link to external CSS file -->
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <div class="container">
+        <!-- App title -->
         <h1>James Todo List</h1>
+        <!-- Theme toggle button -->
         <div id="theme-toggle">
             <button id="dark-mode-btn">🌙 Dark Mode</button>
         </div>
+        <!-- Form to add new tasks -->
         <form id="todo-form">
             <input type="text" id="todo-input" placeholder="Add a new task..." required>
             <button type="submit">Add Task</button>
         </form>
+        <!-- Filter buttons for task status -->
         <div id="filters">
             <button class="filter-btn active" data-filter="all">All</button>
             <button class="filter-btn" data-filter="active">Active</button>
             <button class="filter-btn" data-filter="completed">Completed</button>
         </div>
+        <!-- List of tasks -->
         <ul id="todo-list"></ul>
+        <!-- Button to clear completed tasks -->
         <button id="clear-completed">Clear Completed</button>
+    <!-- Link to external JavaScript file -->
     <script src="js/script.js"></script>
 </body>
 </html>
